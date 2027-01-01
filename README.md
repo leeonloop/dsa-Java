@@ -11,8 +11,8 @@ _Arrays, Strings, HashMap, Two Pointers, Sliding Window_
 | Day | Problem | Topic | Difficulty | Status |
 |---|---|---|---|---|
 | 1 | Two Sum | Arrays/HashMap | Easy | ✅ |
-| 2 | Best Time to Buy and Sell Stock | Arrays | Easy | ⏳ |
-| 3 | Contains Duplicate | HashSet | Easy | ⏳ |
+| 2 | Best Time to Buy and Sell Stock | Arrays | Easy | ✅ |
+| 3 | Contains Duplicate | HashSet | Easy | ✅ |
 | 4 | Maximum Subarray | Kadane | Medium | ⏳ |
 | 5 | Move Zeroes | Two Pointers | Easy | ⏳ |
 | 6 | Valid Anagram | Strings/HashMap | Easy | ⏳ |
