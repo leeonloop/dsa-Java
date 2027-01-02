@@ -15,8 +15,8 @@ _Arrays, Strings, HashMap, Two Pointers, Sliding Window_
 | 3 | Contains Duplicate | HashSet | Easy | ✅ |
 | 4 | Maximum Subarray | Kadane | Medium |✅  |
 | 5 | Move Zeroes | Two Pointers | Easy | ✅ |
-| 6 | Valid Anagram | Strings/HashMap | Easy | ⏳ |
-| 7 | Valid Palindrome | Two Pointers | Easy | ⏳ |
+| 6 | Valid Anagram | Strings/HashMap | Easy | ✅ |
+| 7 | Valid Palindrome | Two Pointers | Easy | ✅ |
 | 8 | Two Sum II | Two Pointers | Medium | ⏳ |
 | 9 | 3Sum | Two Pointers | Medium | ⏳ |
 | 10 | Container With Most Water | Two Pointers | Medium | ⏳ |
